@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 176">
+<style>.blink{transform-origin:100px 77px;animation:wink 4.2s infinite}
+.wing.left{transform-origin:42px 83px;animation:flap .37s ease-in-out alternate infinite}
+.wing.right{transform-origin:158px 83px;animation:flap .37s ease-in-out alternate-reverse infinite}
+.tuft{transform-origin:100px 29px;animation:tuft 1.5s ease-in-out alternate infinite}
+@keyframes wink{0%,38%,44%,100%{transform:scaleY(1)}41%{transform:scaleY(.08)}}
+@keyframes flap{from{transform:rotate(-29deg)}to{transform:rotate(30deg)}}
+@keyframes tuft{to{transform:rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+ <radialGradient id="body" cx=".38" cy=".22" r=".84">
+ <stop stop-color="#ffd17e"/><stop offset=".33" stop-color="#ff9445"/><stop offset=".64" stop-color="#ff6429"/><stop offset=".89" stop-color="#eb3912"/><stop offset="1" stop-color="#ff8751"/></radialGradient>
+ <radialGradient id="edge" cx=".5" cy=".56" r=".51"><stop offset=".83" stop-color="#fff3aa" stop-opacity="0"/><stop offset="1" stop-color="#fff3aa" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="wing" cx=".4" cy=".16" r=".93"><stop stop-color="#ffa156"/><stop offset=".63" stop-color="#ff5822"/><stop offset=".93" stop-color="#cf3513"/><stop offset="1" stop-color="#ff793d"/></radialGradient>
+ <radialGradient id="bib" cx=".45" cy=".4" r=".61"><stop stop-color="#fffdf4"/><stop offset=".66" stop-color="#fff0d5"/><stop offset=".89" stop-color="#ffcc92"/><stop offset="1" stop-color="#fa9857"/></radialGradient>
+ <radialGradient id="bill" cx=".36" cy=".2" r=".82"><stop stop-color="#fff896"/><stop offset=".65" stop-color="#ffbf00"/><stop offset="1" stop-color="#ee7805"/></radialGradient>
+ <radialGradient id="eye" cx=".35" cy=".17" r=".82"><stop stop-color="#554137"/><stop offset=".52" stop-color="#1e1515"/><stop offset=".93" stop-color="#180e11"/><stop offset="1" stop-color="#69402b"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+ <path id="egg" d="M99 23C144 22 169 61 169 103C169 142 139 163 99 163C56 163 31 142 31 102C31 61 57 23 99 23Z"/>
+</defs>
+<g class="feet" fill="url(#bill)"><ellipse cx="79" cy="158" rx="11" ry="8" transform="rotate(-17 79 158)"/><ellipse cx="122" cy="158" rx="11" ry="8" transform="rotate(17 122 158)"/></g>
+<g class="tuft" fill="url(#wing)"><path d="M94 32 C75 26 71 6 82 5 Q94 3 101 24 C102 9 116 5 116 15 Q116 24 105 31Z"/></g>
+<g class="wing left"><path fill="url(#wing)" d="M45 74 C27 68 -4 87 5 100 C11 110 34 106 47 99Z"/></g>
+<g class="wing right"><path fill="url(#wing)" d="M155 74 C173 68 204 87 195 100 C189 110 166 106 153 99Z"/></g>
+<use href="#egg" fill="url(#body)"/><use href="#egg" fill="url(#edge)"/>
+<path fill="url(#bib)" d="M100 101 C151 91 164 154 101 159 C40 158 46 94 100 101Z"/>
+<g class="face">
+<g class="blink" fill="url(#eye)">
+<ellipse cx="76" cy="77" rx="7.1" ry="12.3"/><ellipse cx="124" cy="77" rx="7.1" ry="12.3"/>
+<g fill="#fff" opacity=".92"><circle cx="74" cy="71" r="2.25"/><circle cx="122" cy="71" r="2.25"/></g></g>
+<g fill="#e13d19" opacity=".57" filter="url(#soft)"><ellipse cx="57" cy="92" rx="9" ry="4"/><ellipse cx="143" cy="92" rx="9" ry="4"/></g>
+<path fill="#ac3911" opacity=".55" filter="url(#soft)" d="M88 94Q100 77 112 94Q100 115 88 94"/>
+<path fill="url(#bill)" d="M88 90Q100 77 112 90 C117 96 103 103 100 103 C97 103 83 96 88 90"/>
+</g>
+</svg>
+
