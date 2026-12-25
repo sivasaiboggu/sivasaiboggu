@@ -1,0 +1,27 @@
+name: Update commit bot
+on:
+  schedule:
+    - cron: "4,34 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pulse.mjs"
+      - ".github/workflows/pulse.yml"
+permissions:
+  contents: write
+concurrency:
+  group: daily-count
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Count public commits and draw the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pulse.mjs
