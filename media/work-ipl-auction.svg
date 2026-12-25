@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 206" width="520" height="206" role="img" aria-label="IPL Auction — Live bidding">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.lift{animation:drift 2.2s ease-in-out infinite}
+@keyframes drift{50%{transform:translateY(-9px)}}
+.radar{animation:sweep 4s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.audio{animation:beat 1.25s ease-in-out infinite alternate}
+@keyframes beat{0%,100%{transform:scaleY(.28)}40%{transform:scaleY(1.14)}70%{transform:scaleY(.65)}}
+.turn{animation:roll 4s ease-in-out infinite alternate}
+@keyframes roll{from{transform:rotate(22deg)}to{transform:rotate(68deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="wash" x2="1" y2=".67"><stop stop-color="#621431"/><stop offset="1" stop-color="#e34a31"/></linearGradient></defs>
+<rect width="520" height="206" rx="22" fill="url(#wash)"/>
+<g fill="#fff2d6">
+<text x="26" y="72" font-size="46" font-weight="700" letter-spacing="-2.3">IPL Auction</text>
+<text x="27" y="109" font-size="26" letter-spacing="-.9">Live bidding</text>
+<path d="M30 161h32m-13-13 13 13-13 13" stroke="#fff2d6" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs><radialGradient id="ball" cx=".26" cy=".16" r=".83"><stop stop-color="#ff8a69"/><stop offset=".56" stop-color="#e32220"/><stop offset="1" stop-color="#730420"/></radialGradient></defs><g transform="translate(408 102)"><circle r="84" stroke="#ffbb80" fill="none" opacity=".42"/><ellipse cy="70" rx="52" ry="7" fill="#620819" opacity=".52"/><g class="lift"><g class="turn"><circle r="63" fill="url(#ball)"/><g stroke="#fff1ce" fill="none" stroke-width="2" stroke-dasharray="4 3"><path d="M-6-62Q-42-2-6 62M0-62Q-36-2 0 62M7-62Q-29-2 7 62M13-61Q-23-2 13 61"/></g></g></g></g>
+</svg>
