@@ -2,10 +2,8 @@
 <title id="title">Sivasai Boggu — Software engineer. Voice control, AI and web applications.</title>
 <style>
 text{font-family:Arial,Helvetica,sans-serif}
-.route{stroke-dasharray:6 9;animation:advance 16s linear infinite}
-.plane{animation:glide 5s ease-in-out infinite}
-@keyframes advance{to{stroke-dashoffset:-240}}
-@keyframes glide{50%{transform:translate(4px,-10px)}}
+.journey{animation:coast 5s ease-in-out infinite alternate}
+@keyframes coast{from{transform:translateX(-20px)}to{transform:translateX(28px)}}
 .bar{animation:voice 1.55s ease-in-out infinite alternate}
 @keyframes voice{0%,100%{transform:scaleY(.24)}42%{transform:scaleY(1)}78%{transform:scaleY(.49)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -51,8 +49,92 @@ text{font-family:Arial,Helvetica,sans-serif}
 <path class="bar" style="animation-delay:-3.92s" d="M255 -13v26"/>
 <path class="bar" style="animation-delay:-4.05s" d="M262 -12v24"/>
 </g>
-<path class="route" stroke="#235bfd" stroke-width="2.3" fill="none" d="M541 305C617 222 768 263 776 166C785 71 633 164 730 188C820 211 877 129 900 99"/>
-<g class="plane"><g transform="translate(905 89) rotate(-14) scale(1.7)">
-<path d="M-33-5 33-21 5 20-5 6-18 13-15 0Z" fill="#1754ff"/><path d="M-18 13-15 0 33-21-5 6Z" fill="#98baff"/><path d="m-18 13 13-7-4-5z" fill="#0736c4"/><path d="M-33-5 33-21-15 0Z" fill="#477eff"/>
+<g transform="translate(666 7) scale(1.02)"><g class="journey">
+<defs>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#ffdf66"/><stop offset=".6" stop-color="#ffbd19"/><stop offset="1" stop-color="#ff9d0c"/></linearGradient>
+<linearGradient id="blue" x2=".95" y2=".4"><stop stop-color="#1426b8"/><stop offset="1" stop-color="#477eff"/></linearGradient>
+<g id="wheel">
+<circle r="26" fill="#1d2334"/><g class="wheel"><circle r="17" fill="#bdc7dd"/><circle r="13" fill="#ecf2ff"/>
+<path d="M-11 0H11M0 -11V11" stroke="#99a8ba" stroke-width="4" stroke-linecap="round"/><circle r="6" fill="#526078"/></g>
+</g>
+<style>
+.wheel{animation:spin .44s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chassis{animation:bob .37s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-1.8px)}to{transform:translateY(1.5px)}}
+.gust{stroke-dasharray:42 60 10 48;animation:wind .6s linear infinite}
+@keyframes wind{to{stroke-dashoffset:160}}
+.hop{animation:bounce .48s ease-in-out infinite alternate}
+@keyframes bounce{to{transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<g stroke="#dee2eb" stroke-width="2" stroke-linecap="round"><path class="gust" d="M32 75h72M9 94h72M13 187h50M17 251h290"/><path d="M63 250h214" stroke-width="3"/></g>
+<g fill="#222943" opacity=".09"><ellipse cx="176" cy="248" rx="116" ry="4"/><circle cx="41" cy="232" r="5"/><circle cx="24" cy="236" r="3"/></g>
+<use href="#wheel" x="93" y="222"/><use href="#wheel" x="252" y="222"/>
+<g class="chassis">
+<path fill="none" stroke="#545e77" stroke-width="10" stroke-linecap="round" d="m232 175 20 47M122 211l-30 12H68"/>
+<path d="M78 167h73l13 37h46q14-15 0-72l17-5 14 57-24 36H132Z" fill="url(#gold)"/>
+<path d="M70 180h59l12 36H47q0-23 23-36Z" fill="#ff7414"/>
+<path d="M72 168q-25 15-26 47h104l-12-49Z" fill="url(#gold)"/>
+<path d="M64 190Q75 170 116 174" stroke="#ffe995" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M78 195h21m-25 6h21m-25 6h21" stroke="#a96715" stroke-width="2.7" stroke-linecap="round"/>
+<path d="m51 187-5 10" stroke="#eb4333" stroke-width="7" stroke-linecap="round"/>
+<path d="M220 208q8-30 38-23 19 4 24 21l-31-3Z" fill="url(#gold)"/>
+<path d="M223 195q8-13 25-10l-12-47-10-7-6 7Z" fill="#ffae08"/>
+<path d="M216 119l-6-18" stroke="#626e89" stroke-width="3"/><ellipse transform="rotate(-25 209 98)" cx="209" cy="98" rx="5.5" ry="9" fill="#adb9cf"/>
+<path d="M207 122q7-7 27-8v19l-18 3Z" fill="url(#gold)"/><rect x="230" y="115" width="7" height="16" rx="3" fill="#fff8c8" stroke="#f9b621" stroke-width="2"/>
+<path d="M142 210h68" stroke="#707681" stroke-width="5" stroke-linecap="round"/>
+<path fill="#252938" d="M70 167q1-14 17-14h59q11 0 13 13l-5 4H75Z"/>
+<path d="M114 127q-14 31 18 30h39l-9 40h19l13-46q3-12-11-15l-38-9Z" fill="#24283a"/>
+<path d="m135 142 44 5-8 38" stroke="#41475b" stroke-width="2.5" fill="none"/>
+<path fill="white" d="M162 193h17l6 6 14 3q5 1 4 6h-43Z"/><path stroke="#4779ef" d="M162 205h39m-17-6-5 2" stroke-width="3"/>
+<path d="M146 58l-14 21 19 10 6-27Z" fill="#b76638"/>
+<path fill="#df9155" d="M143 34q28-21 36 4l1 11 5 7-6 3q1 18-18 13l-17-9Z"/>
+<path d="M142 63q-18-4-15-22l-5 3q-1-11 9-16l-3-5q12 3 22-4 22-11 33 2 11 11-3 20l-3-8q-3 9-22 10l2 12-5 1q-3-8-9-5-5 4 3 10Z" fill="#181c2b"/>
+<path d="M137 32q12-2 20-8 11-6 19 0" stroke="#393d4b" fill="none" stroke-width="3" stroke-linecap="round"/>
+<circle cx="173" cy="48" r="2.3"/><path d="M170 62q5 4 9 0M167 43l7-2" stroke="#482d26" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M131 75q12-8 23 6 10 12 1 53l-46 4q-2-29 12-48-18-7-6-16Z" fill="url(#blue)"/>
+<path d="M128 77q-12 7-9 17l16-8" fill="#729aff"/>
+<path d="M143 95l24 27 38 1" stroke="#d88650" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m144 94 15 18" stroke="#486fff" fill="none" stroke-width="21" stroke-linecap="round"/>
+<path d="m151 122 15-13" stroke="#2344dc" stroke-width="5" stroke-linecap="round"/>
+<path d="M201 125h17" stroke="#262a3d" stroke-width="7" stroke-linecap="round"/><circle cx="205" cy="122" r="7" fill="#e3985e"/>
+<g class="hop"><g transform="translate(60 103) scale(.30)">
+<style>.blink{transform-origin:100px 77px;animation:wink 4.2s infinite}
+.wing.left{transform-origin:42px 83px;animation:flap .37s ease-in-out alternate infinite}
+.wing.right{transform-origin:158px 83px;animation:flap .37s ease-in-out alternate-reverse infinite}
+.tuft{transform-origin:100px 29px;animation:tuft 1.5s ease-in-out alternate infinite}
+@keyframes wink{0%,38%,44%,100%{transform:scaleY(1)}41%{transform:scaleY(.08)}}
+@keyframes flap{from{transform:rotate(-29deg)}to{transform:rotate(30deg)}}
+@keyframes tuft{to{transform:rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+ <radialGradient id="body" cx=".38" cy=".22" r=".84">
+ <stop stop-color="#ffd17e"/><stop offset=".33" stop-color="#ff9445"/><stop offset=".64" stop-color="#ff6429"/><stop offset=".89" stop-color="#eb3912"/><stop offset="1" stop-color="#ff8751"/></radialGradient>
+ <radialGradient id="edge" cx=".5" cy=".56" r=".51"><stop offset=".83" stop-color="#fff3aa" stop-opacity="0"/><stop offset="1" stop-color="#fff3aa" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="wing" cx=".4" cy=".16" r=".93"><stop stop-color="#ffa156"/><stop offset=".63" stop-color="#ff5822"/><stop offset=".93" stop-color="#cf3513"/><stop offset="1" stop-color="#ff793d"/></radialGradient>
+ <radialGradient id="bib" cx=".45" cy=".4" r=".61"><stop stop-color="#fffdf4"/><stop offset=".66" stop-color="#fff0d5"/><stop offset=".89" stop-color="#ffcc92"/><stop offset="1" stop-color="#fa9857"/></radialGradient>
+ <radialGradient id="bill" cx=".36" cy=".2" r=".82"><stop stop-color="#fff896"/><stop offset=".65" stop-color="#ffbf00"/><stop offset="1" stop-color="#ee7805"/></radialGradient>
+ <radialGradient id="eye" cx=".35" cy=".17" r=".82"><stop stop-color="#554137"/><stop offset=".52" stop-color="#1e1515"/><stop offset=".93" stop-color="#180e11"/><stop offset="1" stop-color="#69402b"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+ <path id="egg" d="M99 23C144 22 169 61 169 103C169 142 139 163 99 163C56 163 31 142 31 102C31 61 57 23 99 23Z"/>
+</defs>
+<g class="feet" fill="url(#bill)"><ellipse cx="79" cy="158" rx="11" ry="8" transform="rotate(-17 79 158)"/><ellipse cx="122" cy="158" rx="11" ry="8" transform="rotate(17 122 158)"/></g>
+<g class="tuft" fill="url(#wing)"><path d="M94 32 C75 26 71 6 82 5 Q94 3 101 24 C102 9 116 5 116 15 Q116 24 105 31Z"/></g>
+<g class="wing left"><path fill="url(#wing)" d="M45 74 C27 68 -4 87 5 100 C11 110 34 106 47 99Z"/></g>
+<g class="wing right"><path fill="url(#wing)" d="M155 74 C173 68 204 87 195 100 C189 110 166 106 153 99Z"/></g>
+<use href="#egg" fill="url(#body)"/><use href="#egg" fill="url(#edge)"/>
+<path fill="url(#bib)" d="M100 101 C151 91 164 154 101 159 C40 158 46 94 100 101Z"/>
+<g class="face">
+<g class="blink" fill="url(#eye)">
+<ellipse cx="76" cy="77" rx="7.1" ry="12.3"/><ellipse cx="124" cy="77" rx="7.1" ry="12.3"/>
+<g fill="#fff" opacity=".92"><circle cx="74" cy="71" r="2.25"/><circle cx="122" cy="71" r="2.25"/></g></g>
+<g fill="#e13d19" opacity=".57" filter="url(#soft)"><ellipse cx="57" cy="92" rx="9" ry="4"/><ellipse cx="143" cy="92" rx="9" ry="4"/></g>
+<path fill="#ac3911" opacity=".55" filter="url(#soft)" d="M88 94Q100 77 112 94Q100 115 88 94"/>
+<path fill="url(#bill)" d="M88 90Q100 77 112 90 C117 96 103 103 100 103 C97 103 83 96 88 90"/>
+</g>
+
 </g></g>
+</g></g></g>
 </svg>

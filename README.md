@@ -1,19 +1,21 @@
 [![Sivasai Boggu — Software engineer, building voice controls, AI tools and web apps](flight.svg)](https://sivasai-boggu.sivasai-8354.chatgpt.site)
 
-**[Portfolio](https://sivasai-boggu.sivasai-8354.chatgpt.site)** · [Résumé](https://sivasai-boggu.sivasai-8354.chatgpt.site/Sivasai-Boggu.pdf) · [LinkedIn](https://www.linkedin.com/in/sivasai-b-7b625441b) · [Email](mailto:sivasaiboggu@gmail.com)
+**[Visit my portfolio](https://sivasai-boggu.sivasai-8354.chatgpt.site)** · [Human × AI](https://sivasai-boggu.sivasai-8354.chatgpt.site/#human) · [Résumé](https://sivasai-boggu.sivasai-8354.chatgpt.site/Sivasai-Boggu.pdf) · [LinkedIn](https://www.linkedin.com/in/sivasai-b-7b625441b) · [Email](mailto:sivasaiboggu@gmail.com)
 
 I'm Sivasai, a Computer Science student at **IIIT Kottayam** and an **incoming SAP Intern at Airbus** for January–July 2027.
 
-I’m working on [SkyGlide](https://github.com/sivasaiboggu/SkyGlide). I want to be able to start a task by voice, switch to the keyboard halfway through and pick up exactly where I left off.
+I’m building [Piplo](https://github.com/sivasaiboggu/Piplo), a browser that shows you its research plan before it runs. The orange bird from Piplo also keeps track of my work here.
 
-[![My animated commit bot. Click to compare today, yesterday and the past week.](https://raw.githubusercontent.com/sivasaiboggu/sivasaiboggu/pulse-data/today.svg)](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse)
+[![Piplo with today’s public commits and my GitHub contribution calendar. Open the interactive grid.](https://raw.githubusercontent.com/sivasaiboggu/sivasaiboggu/pulse-data/today.svg?v=piplo)](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse)
 
-[**Explore my commits ↗**](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse) · [How the bot works](https://github.com/sivasaiboggu/sivasaiboggu/blob/main/pulse.mjs)
+[**Explore my activity ↗**](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse) · [How Piplo counts](https://github.com/sivasaiboggu/sivasaiboggu/blob/main/pulse.mjs)
 
 <details>
-<summary>What does the bot count?</summary>
+<summary>What’s the difference between commits and contributions?</summary>
 
-It looks up my commits on public default branches from midnight in India. A [GitHub Actions workflow](https://github.com/sivasaiboggu/sivasaiboggu/actions/workflows/pulse.yml) checks twice an hour. GitHub can take a little longer to index a commit or refresh the image.
+The counter starts at midnight in India and counts commits on public default branches. The grid uses GitHub’s contribution calendar, which also includes activity such as pull requests, reviews and issues.
+
+A [GitHub Actions workflow](https://github.com/sivasaiboggu/sivasaiboggu/actions/workflows/pulse.yml) checks twice an hour. GitHub can take a little longer to index a commit or refresh the image.
 
 </details>
 
@@ -21,6 +23,7 @@ It looks up my commits on public default branches from midnight in India. A [Git
 
 | Project | What I built |
 | --- | --- |
+| [Piplo](https://github.com/sivasaiboggu/Piplo) | Plan a search, save passages and compare sources side by side. [Web preview](https://getpiplo.pages.dev/app/) |
 | [SkyGlide](https://github.com/sivasaiboggu/SkyGlide) | Voice and keyboard controls for Windows and Android. [Try the tour](https://skyglide.pages.dev/#demo) |
 | [SecureFlow](https://github.com/sivasaiboggu/secureflow) | A cloud security prototype that groups configuration risks and suggests Terraform fixes. |
 | [HireMind AI](https://github.com/sivasaiboggu/HireMind-AI) | Browser-based résumé parsing, interview practice and coding feedback. |
