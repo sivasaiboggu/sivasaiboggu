@@ -4,9 +4,20 @@
 
 I'm Sivasai, a Computer Science student at **IIIT Kottayam** and an **incoming SAP Intern at Airbus** for January–July 2027.
 
-I’m building [SkyGlide](https://github.com/sivasaiboggu/SkyGlide) to explore a question I keep coming back to. How much of my computer can I control by voice while still being able to switch back to the keyboard mid-task?
+I’m working on [SkyGlide](https://github.com/sivasaiboggu/SkyGlide). I want to be able to start a task by voice, switch to the keyboard halfway through and pick up exactly where I left off.
 
-## Projects
+[![My animated commit bot. Click to compare today, yesterday and the past week.](https://raw.githubusercontent.com/sivasaiboggu/sivasaiboggu/pulse-data/today.svg)](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse)
+
+[**Explore my commits ↗**](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse) · [How the bot works](https://github.com/sivasaiboggu/sivasaiboggu/blob/main/pulse.mjs)
+
+<details>
+<summary>What does the bot count?</summary>
+
+It looks up my commits on public default branches from midnight in India. A [GitHub Actions workflow](https://github.com/sivasaiboggu/sivasaiboggu/actions/workflows/pulse.yml) checks twice an hour. GitHub can take a little longer to index a commit or refresh the image.
+
+</details>
+
+## Selected projects
 
 | Project | What I built |
 | --- | --- |
@@ -21,7 +32,7 @@ I’m building [SkyGlide](https://github.com/sivasaiboggu/SkyGlide) to explore a
 
 ## Open source
 
-As of 25 December 2026, maintainers of **8 open-source projects** have merged **12 of my pull requests**.
+**12 pull requests merged across 8 projects** as of 25 December 2026. Here are four fixes I contributed.
 
 - [Microsoft VS Code C/C++ extension](https://github.com/microsoft/vscode-cpptools/pull/14943) — Clarified which executable to use when debugging Windows dump files.
 - [FreeDive](https://github.com/LarryWg/freedive/pull/195) — Kept the language picker working after Android speech recognition disconnected.
@@ -30,7 +41,9 @@ As of 25 December 2026, maintainers of **8 open-source projects** have merged **
 
 [All merged contributions](https://github.com/search?q=is%3Apr+author%3Asivasaiboggu+is%3Apublic+is%3Amerged+-user%3Asivasaiboggu&type=pullrequests)
 
-## Experience
+<details>
+<summary><strong>Experience and tools</strong></summary>
+
 
 | Team | Role | Dates |
 | --- | --- | --- |
@@ -40,3 +53,5 @@ As of 25 December 2026, maintainers of **8 open-source projects** have merged **
 | Corizo | Software Developer Intern | May–Jul 2025 |
 
 I work mainly with **TypeScript, Python, React, Next.js, FastAPI and PostgreSQL**. My other projects use PyTorch, Redis, Docker, AWS and Terraform.
+
+</details>

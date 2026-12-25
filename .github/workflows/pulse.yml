@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - "pulse.mjs"
+      - "README.md"
       - ".github/workflows/pulse.yml"
 permissions:
   contents: write
