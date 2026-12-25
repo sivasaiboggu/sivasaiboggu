@@ -1,22 +1,22 @@
-[![Sivasai Boggu — Software engineer, building voice controls, AI tools and web apps](flight.svg)](https://sivasai-boggu.sivasai-8354.chatgpt.site)
+[![Sivasai Boggu — Software engineer, building voice controls, AI tools and web apps](flight.svg)](https://sivasaiportfolio.pages.dev)
 
-**[Visit my portfolio](https://sivasai-boggu.sivasai-8354.chatgpt.site)** · [Human × AI](https://sivasai-boggu.sivasai-8354.chatgpt.site/#human) · [Résumé](https://sivasai-boggu.sivasai-8354.chatgpt.site/Sivasai-Boggu.pdf) · [LinkedIn](https://www.linkedin.com/in/sivasai-b-7b625441b) · [Email](mailto:sivasaiboggu@gmail.com)
+**[Visit my portfolio](https://sivasaiportfolio.pages.dev)** · [Human × AI](https://sivasaiportfolio.pages.dev/#human) · [Résumé](https://sivasaiportfolio.pages.dev/Sivasai-Boggu.pdf) · [LinkedIn](https://www.linkedin.com/in/sivasai-b-7b625441b) · [Email](mailto:sivasaiboggu@gmail.com)
 
 I'm Sivasai, a Computer Science student at **IIIT Kottayam** and an **incoming SAP Intern at Airbus** for January–July 2027.
 
-I like building tools that show you what they’re about to do. In [Piplo](https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/piplo), you can review a search plan before it runs. In [SkyGlide](https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/skyglide), you can switch from voice to keyboard halfway through a task.
+I like building tools that show you what they’re about to do. In [Piplo](https://sivasaiportfolio.pages.dev/#project/piplo), you can review a search plan before it runs. In [SkyGlide](https://sivasaiportfolio.pages.dev/#project/skyglide), you can switch from voice to keyboard halfway through a task.
 
 ## Selected work
 
 <p align="center">
-  <a href="https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/piplo"><img width="49%" src="media/work-piplo.svg" alt="Piplo — Research browser"></a>
-  <a href="https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/skyglide"><img width="49%" src="media/work-skyglide.svg" alt="SkyGlide — Voice control"></a>
+  <a href="https://sivasaiportfolio.pages.dev/#project/piplo"><img width="49%" src="media/work-piplo.svg" alt="Piplo — Research browser"></a>
+  <a href="https://sivasaiportfolio.pages.dev/#project/skyglide"><img width="49%" src="media/work-skyglide.svg" alt="SkyGlide — Voice control"></a>
   <br>
-  <a href="https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/secureflow"><img width="49%" src="media/work-secureflow.svg" alt="SecureFlow — Cloud security"></a>
-  <a href="https://sivasai-boggu.sivasai-8354.chatgpt.site/#project/ipl-auction"><img width="49%" src="media/work-ipl-auction.svg" alt="IPL Auction — Live bidding"></a>
+  <a href="https://sivasaiportfolio.pages.dev/#project/secureflow"><img width="49%" src="media/work-secureflow.svg" alt="SecureFlow — Cloud security"></a>
+  <a href="https://sivasaiportfolio.pages.dev/#project/ipl-auction"><img width="49%" src="media/work-ipl-auction.svg" alt="IPL Auction — Live bidding"></a>
 </p>
 
-[**Browse all projects ↗**](https://sivasai-boggu.sivasai-8354.chatgpt.site/#archive) · [Piplo preview](https://getpiplo.pages.dev/app/) · [SkyGlide tour](https://skyglide.pages.dev/#demo) · [Play IPL Auction](https://iplauction-51v.pages.dev/)
+[**Browse all projects ↗**](https://sivasaiportfolio.pages.dev/#archive) · [Piplo preview](https://getpiplo.pages.dev/app/) · [SkyGlide tour](https://skyglide.pages.dev/#demo) · [Play IPL Auction](https://iplauction-51v.pages.dev/)
 
 <details>
 <summary>More projects and source code</summary>
@@ -38,9 +38,9 @@ I like building tools that show you what they’re about to do. In [Piplo](https
 
 ## GitHub activity
 
-[![Piplo with today’s public commits and my GitHub contribution calendar. Open the interactive grid.](https://raw.githubusercontent.com/sivasaiboggu/sivasaiboggu/pulse-data/today.svg?v=piplo)](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse)
+[![Piplo with today’s public commits and my GitHub contribution calendar. Open the interactive grid.](https://raw.githubusercontent.com/sivasaiboggu/sivasaiboggu/pulse-data/today.svg?v=piplo)](https://sivasaiportfolio.pages.dev/#pulse)
 
-[**Explore my activity ↗**](https://sivasai-boggu.sivasai-8354.chatgpt.site/#pulse) · [How Piplo counts](https://github.com/sivasaiboggu/sivasaiboggu/blob/main/pulse.mjs)
+[**Explore my activity ↗**](https://sivasaiportfolio.pages.dev/#pulse) · [How Piplo counts](https://github.com/sivasaiboggu/sivasaiboggu/blob/main/pulse.mjs)
 
 <details>
 <summary>What’s the difference between commits and contributions?</summary>
